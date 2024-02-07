@@ -3,7 +3,7 @@
 ***
 
 ## Project Description
-
+The “MealMate" web application aims to revolutionize meal planning by leveraging cutting-edge technology. Through the utilization of image processing algorithms, the application will transform the way individuals approach cooking. By simply uploading images of vegetables, users will receive personalized recipe recommendations tailored to their available ingredients. This innovative approach promises to simplify the meal preparation process and alleviate the burden of decision-making, ultimately enhancing the culinary experience for users.
 
 
 ***
@@ -31,11 +31,12 @@
 An overview of how you are going to implement this project goes here
 
 ***
-
 ### Languages and Tools
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" title="Fast API" alt="FastAPI" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="Mongo DB" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" title="Firebase" alt="Firebase" width="120" height="120"/>&nbsp;
 For icons please refer - https://devicon.dev
 
 ***
