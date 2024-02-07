@@ -13,8 +13,8 @@ The “MealMate" web application aims to revolutionize meal planning by leveragi
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Sarath.jpg" width="250"><br />Sarath Upadrista(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Gowru, Kundan Sai Datta Prasad(<a href="mailto:student pace email id">student pace email id</a>)</td>
- <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Varkala, Pavan Kumar(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Kundan.jpg" width="250"><br />Gowru, Kundan Sai Datta Prasad(<a href="mailto:student pace email id">student pace email id</a>)</td>
+ <td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Pavan.jpg" width="250"><br />Varkala, Pavan Kumar(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Avhad, Dipali Vijay (<a href="mailto:student pace email id">student pace email id</a>)</td>
