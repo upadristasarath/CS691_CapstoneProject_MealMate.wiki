@@ -1,4 +1,4 @@
-# OnePiece - Pace University Capstone Project
+# MealMate - Pace University Capstone Project
 
 ***
 
