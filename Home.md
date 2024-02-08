@@ -20,6 +20,10 @@ The “MealMate" web application aims to revolutionize meal planning by leveragi
    <td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Dipali.jpg" width="250"><br />Avhad, Dipali Vijay (<a href="mailto:da55674n@pace.edu">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Archana.jpg" width="250"><br />Barka, Archana (<a href="mailto:ab96045n@pace.edu">student pace email id</a>)</td>
 <td></td>
+<td align="center" valign="center"><img src="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/TeamPhotos/Harika.jpg" width="250"><br />Dharavath, Harika (<a href="mailto:hd34397n@pace.edu">student pace email id</a>)</td>
+
+
+
   </tr>
 </table>
 
