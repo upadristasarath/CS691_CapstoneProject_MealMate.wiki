@@ -57,7 +57,7 @@ An overview of how you are going to implement this project goes here
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
