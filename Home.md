@@ -46,7 +46,8 @@ An overview of how you are going to implement this project goes here
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]
+<a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
 <br />1b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
