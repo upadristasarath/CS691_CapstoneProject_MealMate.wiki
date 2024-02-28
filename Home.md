@@ -55,7 +55,7 @@ An overview of how you are going to implement this project goes here
 ### Sprint Burndown Charts and Completed Tasks
 
 1. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 1 Completed Tasks</a>
- 
+2. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 2 Completed Tasks</a>
 
 ### Team Working Agreement
 
