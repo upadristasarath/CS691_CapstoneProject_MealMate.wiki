@@ -49,9 +49,9 @@ An overview of how you are going to implement this project goes here
 <br />1a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
 <br />1b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=EqvcD7CAO2E)
-<br />1a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
-<br />1b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=EqvcD7CAO2E)
+<br />2a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br />2b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 ### Sprint Burndown Charts and Completed Tasks
 
 1. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 1 Completed Tasks</a>
