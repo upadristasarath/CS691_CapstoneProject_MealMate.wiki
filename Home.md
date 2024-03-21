@@ -52,10 +52,16 @@ An overview of how you are going to implement this project goes here
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=EQUmnSbB8ME)
 <br />2a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
 <br />2b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=EQUmnSbB8ME)
+<br />3a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pdf">View Deliverable 3 Presentation Slides as PDF</a>
+<br />3b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 1 Completed Tasks</a>
 2. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 2 Completed Tasks</a>
+3. <a id="raw-url" href="https://github.com/users/upadristasarath/projects/1">Deliverable 3 Completed Tasks</a>
 
 ### Team Working Agreement
 
