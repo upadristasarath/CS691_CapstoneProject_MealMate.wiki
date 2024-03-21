@@ -53,7 +53,7 @@ An overview of how you are going to implement this project goes here
 <br />2a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pdf">View Deliverable 2 Presentation Slides as PDF</a>
 <br />2b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
-3. [Watch Deliverable 3 Presentation Video](https://youtu.be/N_wSMfSWt24)
+3. [Watch Deliverable 3 Presentation Video](https://drive.google.com/file/d/10eYXz3993kT-pyp1fUW3vuo7JbRfWzO_/view?usp=drive_link)
 <br />3a. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%203/Deliverable%203.pdf">View Deliverable 3 Presentation Slides as PDF</a>
 <br />3b. <a id="raw-url" href="https://github.com/upadristasarath/CS691_CapstoneProject_MealMate/blob/main/ProjectDocs/Spring%203/Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 
