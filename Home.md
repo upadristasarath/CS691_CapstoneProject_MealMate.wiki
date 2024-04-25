@@ -5,6 +5,9 @@
 ## Project Description
 The “MealMate" web application aims to revolutionize meal planning by leveraging cutting-edge technology. Through the utilization of image processing algorithms, the application will transform the way individuals approach cooking. By simply uploading images of vegetables, users will receive personalized recipe recommendations tailored to their available ingredients. This innovative approach promises to simplify the meal preparation process and alleviate the burden of decision-making, ultimately enhancing the culinary experience for users.
 
+## Key Features
+* Users, can effortlessly discover recipies with Meal Mate by simply snapping a pic of your veggies, eliminating the need for browsing YouTube or recipe books
+* Users can enjoy convenient access to personalize recipe suggesting based on available vegetables at home with Meal Mate, streamlining your cooking experiece
 
 ***
 
@@ -26,9 +29,14 @@ The “MealMate" web application aims to revolutionize meal planning by leveragi
 ***
 
 ## Project Design
-
-
-An overview of how you are going to implement this project goes here
+The design of the mobile application focuses on integrating specific technologies and services to streamline the functionality of detecting ingredients from images and generating recipes refer figure 1. Developed using the Expo framework, the application leverages the Vision API for ingredient
+recognition, the ChatGPT API for recipe suggestion, and Firebase for data management and user authentication.
+B. Key Components:
+* Mobile Application (Client-side): Acts as the user interface, facilitating image uploads, ingredient recognition, recipe display, and user interactions such as saving recipes or adjusting preferences.
+* Vision API: Utilized for processing uploaded images to detect and identify ingredients. This component is crucial for the automatic recognition process.
+* ChatGPT API: Engaged to generate and refine recipe suggestions based on the ingredients identified by the Vision API. It enhances the user experience by providing tailored culinary solutions.
+* Firebase Authentication: Manages user authentication, enabling secure access and a personalized user experience across the application.
+* Firebase Database: Stores and retrieves user data, preferences, and a catalog of recipes. It supports the functionality of saving favorite recipes and customizing user preferences.
 
 ***
 ### Languages and Tools
